@@ -1,5 +1,8 @@
 
 # Global Air Quality Intelligence Dashboard
+## Executive Dashboard Preview
+
+![Global Air Quality Intelligence Dashboard](GLOBAL%20AIR%20QUALITY.png)
 
 ## Project Overview
 
